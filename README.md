@@ -1,6 +1,6 @@
 # RS2Vietnam AI overhaul (compatible with BO)
 
-An unofficial Windows add-on for Rising Storm 2: Vietnam. Play on Vietnam maps with the stock game, or add Black Orchestra 1.3 for WWII maps. The AI is tuned for individual maps and game modes to improve combat performance.
+An unofficial Windows add-on for Rising Storm 2: Vietnam. Play on Vietnam maps with the stock game, or add Black Orchestra 1.3 for WWII maps. We recommend starting with Territories (TE). It is currently the only mode with dedicated AI tuning.
 
 **[Download the latest release](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest)** · [Black Orchestra 1.3 Full on ModDB](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
@@ -19,7 +19,7 @@ Choose the release asset ending in the package name above. Each ZIP has a matchi
 
 ## 中文说明
 
-这是《风起云涌 2：越南》的非官方 Windows 模组。我们针对不同地图和玩法模式优化了 AI，以改善其作战表现。
+这是《风起云涌 2：越南》的非官方 Windows 模组。推荐先玩领土模式（TE）。目前的 AI 专项优化仅针对这一模式。
 
 **[下载最新版本](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest)** · [在 ModDB 获取 Black Orchestra 1.3 完整包](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
