@@ -1,6 +1,10 @@
 # RS2Vietnam AI overhaul (compatible with BO)
 
-An unofficial Windows mod for Rising Storm 2: Vietnam. The AI is tuned for specific maps and modes. Start with **Territories (TE)**. In beta5, US bots at HueCity more often cross beside the bridge and push on to C. Bots can still hesitate at the bridge. Expect fights outside the objectives at CuChi and a slow push up Hill937. Other maps may vary. BO maps were not retested this round.
+An unofficial Windows mod for Rising Storm 2: Vietnam. The AI is tuned for specific maps and modes. Start with **Vietnam Territories (TE)**. In beta6, both teams can press harder in a close fight. You can adjust **Caution** and **Aggression** separately from aim. Try HueCity first.
+
+**Full-match testing**
+
+Only three Vietnam Territories (TE) maps have completed full-match testing so far. On VNTE-HueCity, VNTE-CuChi and VNTE-Hill937, bots fought on both sides without human intervention until the round ended naturally. We then reviewed how both teams attacked and defended. We plan to tune more maps individually in future updates. This round included one full 48-bot match per map and separate stage tests. We did not retest BO maps.
 
 [Download on GitHub](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [Report an issue or suggest a change](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [Black Orchestra 1.3 Full on ModDB](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
@@ -26,7 +30,11 @@ Stop the server before updating the server package and repair the AI in the mana
 
 ## 中文说明
 
-这是《风起云涌 2：越南》的非官方 Windows 模组。AI 针对地图和模式做了优化，目前推荐玩**领土模式（TE）**。在 beta5 的顺化实测中，美军更常从桥外过河并继续攻入 C 点，桥头近战仍可能迟疑。古芝常在点外交火，高地 937 中段推进较慢。其他地图的表现可能有差异，BO 地图本轮未复测。
+这是《风起云涌 2：越南》的非官方 Windows 模组。AI 针对地图和模式做了优化，目前推荐**越南领土模式（TE）**。beta6 中双方争夺据点时更愿意主动进攻和反清。新增「行动谨慎度」和「主动清敌」，枪法仍单独设置。建议先试 HueCity。
+
+**全量测试范围**
+
+目前只有三张越南领土模式（TE）地图完成了全量测试，包括 VNTE-HueCity、VNTE-CuChi 和 VNTE-Hill937。全量测试指双方完全由 Bot 作战，自然打完整局，再复盘评估攻防表现。其他地图会在后续版本中陆续开展针对性适配。本轮每图各跑一场 48 个 Bot 的完整对局，另有分阶段复测。BO 地图本轮未复测。
 
 [在 GitHub 下载](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [反馈问题或提出建议](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [在 ModDB 获取 Black Orchestra 1.3 完整包](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
