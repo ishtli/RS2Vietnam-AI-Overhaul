@@ -1,30 +1,43 @@
 # RS2Vietnam AI overhaul (compatible with BO)
 
-An unofficial Windows add-on for Rising Storm 2: Vietnam. Play on Vietnam maps with the stock game, or add Black Orchestra 1.3 for WWII maps. We recommend starting with Territories (TE). It is currently the only mode with dedicated AI tuning.
+An unofficial Windows mod for Rising Storm 2: Vietnam. The AI is tuned for specific maps and modes. Start with **Territories (TE)**. In beta5, US bots at HueCity more often cross beside the bridge and push on to C. Bots can still hesitate at the bridge. Expect fights outside the objectives at CuChi and a slow push up Hill937. Other maps may vary. BO maps were not retested this round.
 
-**[Download the latest release](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest)** · [Black Orchestra 1.3 Full on ModDB](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
+[Download on GitHub](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [Report an issue or suggest a change](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [Black Orchestra 1.3 Full on ModDB](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
-| Package | When to use it |
+| Choose the file ending in | How to start |
 | --- | --- |
-| `player-windows.zip` | Local play. Extract outside the Steam game folder, run `RS2Launcher.exe` and open **Install / Repair**. Select **Vietnam AI** for RS2 alone or **BO + Tactical AI** with your BO archive. |
-| `server-windows.zip` | Local dedicated server for Vietnam maps. Install the RS2 dedicated server separately (SteamCMD 418480). Open `RS2ServerManager.exe`, select that folder and run **Local test**. |
+| `player-windows.zip` | Extract outside the Steam game folder. Open `RS2Launcher.exe` → **Install / Repair**. Select **Vietnam AI** for stock RS2. No BO or GOM4 needed. For WWII maps, choose **BO + Tactical AI** and supply the BO 1.3 archive. |
+| `server-windows.zip` | Install the RS2 dedicated server separately (SteamCMD 418480). Open `RS2ServerManager.exe`, select the dedicated server folder, install the AI and run **Local test**. |
 
-**Updating a player installation** · Close the game and launcher. Copy the contents of the new player folder into your existing launcher folder and run `RS2Launcher.exe`. Keep your Runtime folder and settings. In **Install / Repair**, repair the tactical extension once. The launcher checks the installed AI before a local match. No new BO download is needed.
+**Updating** · Exit the game and launcher. Copy the three new player files over the old ones, keeping Runtime, backups and settings. Run **Install / Repair → Repair tactical AI** once and check for **AI verified**. No new BO download is needed. Server operators should stop the server and use the new manager to repair the AI before restarting. Both ZIPs have a matching SHA-256 file. GitHub’s automatic Source code archives contain only this page.
 
-**Dedicated server** · Local test runs eight bots and stops automatically. To play, choose **Start server** and connect from a stock Steam client's main menu using the console command shown in the manager. Joining this Vietnam server requires no BO, GOM4 or player package. The server is unranked and defaults to local play.
+**Dedicated server** · The eight-bot local test stops automatically. To play, choose **Start server** and enter the manager’s console command at the stock Steam game menu. Joining this unranked Vietnam server requires no player package, BO or GOM4. We tested a local connection on one PC. LAN and Internet play remain unverified.
 
-**Movement data** · Solo path recording and dedicated player routes are separate and off by default. Enabling server routes sends automatic chat notices. The server stores per-round paths locally with temporary numbers and no names, voice or chat in the route files. Treat them as private. Ordinary engine logs can contain identifying information.
+### Help and feedback
 
-Choose the release asset ending in the package name above. Each ZIP has a matching SHA-256 file. GitHub’s automatic source archives contain only this distribution page. The game and BO assets are obtained separately.
+- Open **Help / FAQ** for progress, downloads and feedback. Add the developer on QQ at **550966973** for mod details and game group invitations.
+- New player profiles record performance, bot details and solo host movement by default. Check your settings before play. Dedicated player routes are separate and off by default. Enabling them sends chat notices. Routes use temporary numbers, without names, voice or chat.
+- Logged sessions are compressed on exit or managed server shutdown. Keep the local ZIP private. It contains the full log, which may include personal data, and a diagnostic summary. Log management supports manual deletion. Quick cleanup covers ordinary archives older than seven days and keeps the newest three, flagged and abnormal sessions.
+- Use **Desktop ZIP** to select a session. Solo players can omit their own route. Check the ZIP before attaching it to a public GitHub issue. Include the map, objective, team, bot count, aim, approximate time and your suggestion. The launcher never uploads reports automatically.
 
 ## 中文说明
 
-这是《风起云涌 2：越南》的非官方 Windows 模组。推荐先玩领土模式（TE）。目前的 AI 专项优化仅针对这一模式。
+这是《风起云涌 2：越南》的非官方 Windows 模组。AI 针对地图和模式做了优化，目前推荐玩**领土模式（TE）**。在 beta5 的顺化实测中，美军更常从桥外过河并继续攻入 C 点，桥头近战仍可能迟疑。古芝常在点外交火，高地 937 中段推进较慢。其他地图的表现可能有差异，BO 地图本轮未复测。
 
-**[下载最新版本](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest)** · [在 ModDB 获取 Black Orchestra 1.3 完整包](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
+[在 GitHub 下载](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [反馈问题或提出建议](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [在 ModDB 获取 Black Orchestra 1.3 完整包](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
-- **本地游玩**请选择文件名以 `player-windows.zip` 结尾的附件。解压到 Steam 游戏目录以外，运行 `RS2Launcher.exe`，打开「安装 / 修复」。只玩越南增强 Bot 无需 BO 或 GOM4。要玩二战地图，选择「BO + 战术扩展」并指定 BO 1.3 安装包。
-- **玩家版更新**时，先关闭游戏和启动器。把新版玩家文件夹里的内容复制到原启动器目录，保留 Runtime 和设置，运行 `RS2Launcher.exe`。打开「安装 / 修复」，点一次「安装 / 修复战术扩展」。启动器会检查 AI 版本，无需重新下载 BO。
-- **独立专服**请选择以 `server-windows.zip` 结尾的附件。另装 RS2 专服（SteamCMD 418480）。打开 `RS2ServerManager.exe`，选专服根目录，检测后点「本机自测」。8 个 Bot 分队开局后会自动停服。自己加入请用「启动专服」，再在 Steam 原版主菜单的控制台输入面板显示的命令。默认在本机运行越南地图，非排名，加入无需玩家包、BO 或 GOM4。
-- **路线数据**分为单机个人采样和专服按人记录，默认均关闭。专服开启后强制发送聊天区公告，路线文件按回合临时编号，本地保存，不含姓名、语音或聊天。请妥善保管，普通引擎日志可能包含身份信息。
-- 两个附件均附有 SHA-256 校验值。GitHub 自动生成的 Source code 压缩包只含本页说明。游戏和 BO 本体需自行取得。
+| 选择以此结尾的附件 | 安装方式 |
+| --- | --- |
+| `player-windows.zip` | 解压到 Steam 游戏目录以外。打开 `RS2Launcher.exe`，进入「安装 / 修复」。越南增强 AI 只需原版 RS2，无需 BO 或 GOM4。玩二战地图时选「BO + 战术扩展」，再指定 BO 1.3 安装包。 |
+| `server-windows.zip` | 单独安装 RS2 专服（SteamCMD 418480）。打开 `RS2ServerManager.exe`，选择专服根目录，安装 AI 并运行「本机自测」。 |
+
+**更新**　退出游戏和启动器。用新版玩家目录里的三个文件覆盖同名文件，保留 Runtime、备份和设置。打开「安装 / 修复」，点一次「安装 / 修复战术扩展」，确认显示「AI 与启动器一致」。无需重新下载 BO。专服请先停服，用新版管理器修复 AI 后再开服。两个 ZIP 各附同名 SHA-256 校验文件。GitHub 自动生成的 Source code 压缩包只含本页说明。
+
+**专服联机**　8 个 Bot 的本机自测结束后会自动停服。要加入游戏，请点「启动专服」，再到 Steam 原版游戏主菜单，在控制台输入管理器显示的命令。越南专服为非排名模式，玩家加入无需玩家包、BO 或 GOM4。已验证在同一台电脑上连接，局域网与公网联机待验证。
+
+### 帮助和反馈
+
+- 在「帮助 / FAQ」查看开发进度、获取下载和反馈入口。想了解更多模组信息或加入游戏群，可加作者个人 QQ **550966973**。
+- 玩家版新配置默认记录性能、Bot 详细行为和单人房主路线，开局前可调整。专服逐人路线独立设置，默认关闭。打开后会发送聊天区公告，路线文件使用临时编号，不含姓名、语音或聊天。
+- 启用记录后，退出游戏或停止由管理器启动的专服时会压缩日志。本机 ZIP 含诊断摘要和可能带有个人信息的完整日志，请勿公开。日志管理支持手动删除。一键清理只处理 7 天前的普通归档，会保留最近 3 场、已标记和异常记录。
+- 点击「打包到桌面…」选择场次，单人玩家可取消附带自己的路线。GitHub Issues 公开可见，请先检查 ZIP 再自行附上。反馈时请写清地图、点位、阵营、Bot 数、枪法、发生时间和修改建议。启动器不会自动上传。
