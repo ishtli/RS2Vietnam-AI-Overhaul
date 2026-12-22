@@ -1,10 +1,10 @@
 # RS2Vietnam AI overhaul (compatible with BO)
 
-An unofficial Windows mod for Rising Storm 2: Vietnam. The AI is tuned for specific maps and modes. Start with **Vietnam Territories (TE)**. In beta6, both teams can press harder in a close fight. You can adjust **Caution** and **Aggression** separately from aim. Try HueCity first.
+An unofficial Windows mod for Rising Storm 2: Vietnam. In **1.3.2-beta1**, the core AI design for Vietnam **Territories (TE)** is largely settled. We now focus on how bots use each map and coordinate attacks. Try **VNTE-HueCity** first. Attackers keep trying to reach D after taking E, though the defenders can still hold them off.
 
-**Full-match testing**
+**Playtest coverage**
 
-Only three Vietnam Territories (TE) maps have completed full-match testing so far. On VNTE-HueCity, VNTE-CuChi and VNTE-Hill937, bots fought on both sides without human intervention until the round ended naturally. We then reviewed how both teams attacked and defended. We plan to tune more maps individually in future updates. This round included one full 48-bot match per map and separate stage tests. We did not retest BO maps.
+Only **VNTE-HueCity**, **VNTE-CuChi** and **VNTE-Hill937** have completed full-match reviews so far. In 1.3.1-beta6, we let 48 bots fight on both sides until each round ended naturally. In 1.3.2-beta1 we repeated stage checks with 48 bots on all three maps and took a closer look at D and E on HueCity. We did not repeat the full matches or retest BO maps. We plan to tune more maps individually.
 
 [Download on GitHub](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [Report an issue or suggest a change](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [Black Orchestra 1.3 Full on ModDB](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
@@ -30,11 +30,11 @@ Stop the server before updating the server package and repair the AI in the mana
 
 ## 中文说明
 
-这是《风起云涌 2：越南》的非官方 Windows 模组。AI 针对地图和模式做了优化，目前推荐**越南领土模式（TE）**。beta6 中双方争夺据点时更愿意主动进攻和反清。新增「行动谨慎度」和「主动清敌」，枪法仍单独设置。建议先试 HueCity。
+这是《风起云涌 2：越南》的非官方 Windows 模组。**1.3.2-beta1** 的越南**领土模式（TE）** AI 基础设计已基本定型，后续重点改善各张地图的地形利用和攻防配合。建议先试 **VNTE-HueCity（顺化）**。美军拿下 E 后会继续增援 D 点的进攻，越军仍有机会守住。
 
-**全量测试范围**
+**测试范围**
 
-目前只有三张越南领土模式（TE）地图完成了全量测试，包括 VNTE-HueCity、VNTE-CuChi 和 VNTE-Hill937。全量测试指双方完全由 Bot 作战，自然打完整局，再复盘评估攻防表现。其他地图会在后续版本中陆续开展针对性适配。本轮每图各跑一场 48 个 Bot 的完整对局，另有分阶段复测。BO 地图本轮未复测。
+目前只有 **VNTE-HueCity（顺化）**、**VNTE-CuChi（古芝）** 和 **VNTE-Hill937（高地 937）** 完成了整局测试和复盘。1.3.1-beta6 中，每张图都由 48 个 Bot 分成两队，自然打到结算。1.3.2-beta1 对这三张图做了 48 个 Bot 的分阶段复测，重点观察顺化 D、E 点。本版没有重跑三张图的完整自然局，也没有复测 BO 地图。后续将逐步适配更多地图。
 
 [在 GitHub 下载](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [反馈问题或提出建议](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [在 ModDB 获取 Black Orchestra 1.3 完整包](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
