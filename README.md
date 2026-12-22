@@ -1,5 +1,7 @@
 # RS2Vietnam AI overhaul (compatible with BO)
 
+Play solo against bots on your PC. Choose a map, set the bot count and difficulty, then select **Start solo match** on the Play tab.
+
 An unofficial Windows mod for Rising Storm 2: Vietnam. In **1.3.2-beta1**, the core AI design for Vietnam **Territories (TE)** is largely settled. We now focus on how bots use each map and coordinate attacks. Try **VNTE-HueCity** first. Attackers keep trying to reach D after taking E, though the defenders can still hold them off.
 
 **Playtest coverage**
@@ -14,18 +16,20 @@ Only **VNTE-HueCity**, **VNTE-CuChi** and **VNTE-Hill937** have completed full-m
 
 **Already installed? Save time by updating in place.** Close the game and the old launcher. Open the new player ZIP and copy its **four files** directly into the old launcher folder, replacing matching names. Keep `Runtime`, `launcher-settings.json`, profiles, backups and logs. Run the new `RS2Launcher.exe` once. The default installation checks the runtime and installed AI automatically and reuses verified BO files. If your old shortcut opens `BOLauncher.exe`, point it to the new EXE.
 
-**Repair** · For a custom folder or a retry, check the paths under **Install / Repair**, click **Check setup**, then **Upgrade and verify**. Look for **AI verified** on enhanced installs. Only supply the BO 1.3 source again if BO files need repair. BO-only clients should keep using **BO only**. Open **Setup guide** on the install page or read `readme.txt` (English) or `安装前推荐阅读.txt` (Chinese).
+**Repair** · For a custom folder or a retry, check the paths under **Install / Repair**, click **Check setup**, then **Upgrade and verify**. Look for **AI verified** on enhanced installs. Only supply the BO 1.3 source again if BO files need repair. To repair a BO-only install, choose **BO only** again. Open **Setup guide** on the install page or read `readme.txt` (English) or `安装前推荐阅读.txt` (Chinese).
 
 Only the player ZIP and its SHA-256 checksum are available here. Older in-app and bundled download instructions may be out of date. GitHub’s automatic Source code archives contain only this page.
 
 ### Help and feedback
 
 - Open **About / FAQ** in the player launcher for progress, downloads and feedback. Add the developer on QQ at **550966973** for mod details and game group invitations.
-- New player profiles record performance, bot details and solo host movement by default. Check your settings before play.
+- New player profiles record performance, bot details and your own movement by default. Check your settings before play.
 - Logged sessions are compressed on exit. Keep the local ZIP private. It contains the full log, which may include personal data, and a diagnostic summary. Log management supports manual deletion. Quick cleanup covers ordinary archives older than seven days and keeps the newest three, flagged and abnormal sessions.
 - Use **Desktop ZIP** to select a session. Solo players can omit their own route. Check the ZIP before attaching it to a public GitHub issue. Include the map, objective, team, bot count, aim, approximate time and your suggestion. The launcher never uploads reports automatically.
 
 ## 中文说明
+
+在本机与 Bot 进行单人对局。选择地图、人数和难度后，在「开局」页点击「开始单机对局」。
 
 这是《风起云涌 2：越南》的非官方 Windows 模组。**1.3.2-beta1** 的越南**领土模式（TE）** AI 基础设计已基本定型，后续重点改善各张地图的地形利用和攻防配合。建议先试 **VNTE-HueCity（顺化）**。美军拿下 E 后会继续增援 D 点的进攻，越军仍有机会守住。
 
@@ -41,13 +45,13 @@ Only the player ZIP and its SHA-256 checksum are available here. Older in-app an
 
 **已安装旧版？覆盖旧目录可以节省大量时间。** 退出游戏和旧启动器。将新版玩家包里的**四个文件**直接复制到原来的启动器目录，覆盖同名文件。保留 `Runtime`、`launcher-settings.json`、配置、备份和日志。运行一次新的 `RS2Launcher.exe`，等待默认目录的自动升级校验结束。完好的 BO 文件会直接复用，不用重新解压。旧快捷方式如果指向 `BOLauncher.exe`，请改指新版。
 
-**修复**　使用自定义目录或需要重试时，在「安装 / 修复」确认路径，点「检查环境」再点「升级并校验」。增强版应显示「AI 与启动器一致」。BO 有缺件或损坏时才需再次提供 BO 1.3 来源。只玩 BO 客户端的玩家请沿用「仅安装 BO」。安装页有「安装与升级说明」按钮，随包附中文 `安装前推荐阅读.txt` 和英文 `readme.txt`。
+**修复**　使用自定义目录或需要重试时，在「安装 / 修复」确认路径，点「检查环境」再点「升级并校验」。增强版应显示「AI 与启动器一致」。BO 有缺件或损坏时才需再次提供 BO 1.3 来源。修复 BO 资源时可沿用「仅安装 BO」。安装页有「安装与升级说明」按钮，随包附中文 `安装前推荐阅读.txt` 和英文 `readme.txt`。
 
 本页只提供玩家包和同名 SHA-256 校验文件。旧版启动器或随包说明中的下载提示如有出入，请以此页为准。GitHub 自动生成的 Source code 压缩包只含本页说明。
 
 ### 帮助和反馈
 
 - 在玩家版「关于 / FAQ」查看开发进度、获取下载和反馈入口。想了解更多模组信息或加入游戏群，可加作者个人 QQ **550966973**。
-- 玩家版新配置默认记录性能、Bot 详细行为和单人房主路线，开局前可调整。
+- 玩家版新配置默认记录性能、Bot 详细行为和个人路线，开局前可调整。
 - 启用记录后，退出游戏时会压缩日志。本机 ZIP 含诊断摘要和可能带有个人信息的完整日志，请勿公开。日志管理支持手动删除。一键清理只处理 7 天前的普通归档，会保留最近 3 场、已标记和异常记录。
 - 点击「打包到桌面…」选择场次，单人玩家可取消附带自己的路线。GitHub Issues 公开可见，请先检查 ZIP 再自行附上。反馈时请写清地图、点位、阵营、Bot 数、枪法、发生时间和修改建议。启动器不会自动上传。
