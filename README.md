@@ -2,11 +2,11 @@
 
 Play solo against bots on your PC. Choose a map, set the bot count and difficulty, then select **Start solo match** on the Play tab.
 
-An unofficial Windows mod for Rising Storm 2: Vietnam. In **1.3.2-beta1**, the core AI design for Vietnam **Territories (TE)** is largely settled. We now focus on how bots use each map and coordinate attacks. Try **VNTE-HueCity** first. Attackers keep trying to reach D after taking E, though the defenders can still hold them off.
+This unofficial Windows mod for Rising Storm 2: Vietnam supports offline solo play. **1.3.2** brings map-specific AI to **all 25 Territories (TE) maps in the base game**. Try **VNTE-HueCity** for street fighting, **VNTE-CuChi** for close combat or **VNTE-Hill937** for hillside assaults.
 
 **Playtest coverage**
 
-Only **VNTE-HueCity**, **VNTE-CuChi** and **VNTE-Hill937** have completed full-match reviews so far. In 1.3.1-beta6, we let 48 bots fight on both sides until each round ended naturally. In 1.3.2-beta1 we repeated stage checks with 48 bots on all three maps and took a closer look at D and E on HueCity. We did not repeat the full matches or retest BO maps. We plan to tune more maps individually.
+We checked every objective stage on all 25 maps with 48 bots. We also watched a smaller selection of full matches play out naturally. Map layouts and travel times vary, so some objectives still fall quickly while others can hold up an attack. See the map picker and the included guide for details. Black Orchestra 1.3 remains optional. This round of testing covered Vietnam TE. We saw an occasional freeze early in a test round. If you encounter it, please include the map and approximate time in your report.
 
 [Download on GitHub](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [Report an issue or suggest a change](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [Black Orchestra 1.3 Full on ModDB](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
@@ -18,7 +18,7 @@ Only **VNTE-HueCity**, **VNTE-CuChi** and **VNTE-Hill937** have completed full-m
 
 **Repair** · For a custom folder or a retry, check the paths under **Install / Repair**, click **Check setup**, then **Upgrade and verify**. Look for **AI verified** on enhanced installs. Only supply the BO 1.3 source again if BO files need repair. To repair a BO-only install, choose **BO only** again. Open **Setup guide** on the install page or read `readme.txt` (English) or `安装前推荐阅读.txt` (Chinese).
 
-Only the player ZIP and its SHA-256 checksum are available here. Older in-app and bundled download instructions may be out of date. GitHub’s automatic Source code archives contain only this page.
+Download the player ZIP. You can verify it with the matching SHA-256 file. GitHub’s automatic Source code archives contain only this page.
 
 ### Help and feedback
 
@@ -31,11 +31,11 @@ Only the player ZIP and its SHA-256 checksum are available here. Older in-app an
 
 在本机与 Bot 进行单人对局。选择地图、人数和难度后，在「开局」页点击「开始单机对局」。
 
-这是《风起云涌 2：越南》的非官方 Windows 模组。**1.3.2-beta1** 的越南**领土模式（TE）** AI 基础设计已基本定型，后续重点改善各张地图的地形利用和攻防配合。建议先试 **VNTE-HueCity（顺化）**。美军拿下 E 后会继续增援 D 点的进攻，越军仍有机会守住。
+这是《风起云涌 2：越南》的非官方 Windows 单机模组。**1.3.2** 已针对**越南本体全部 25 张领土模式（TE）地图**优化 AI。想打巷战可以先试 **VNTE-HueCity（顺化）**，喜欢近距离交火可以试 **VNTE-CuChi（古芝）**，山地攻防推荐 **VNTE-Hill937（高地 937）**。
 
 **测试范围**
 
-目前只有 **VNTE-HueCity（顺化）**、**VNTE-CuChi（古芝）** 和 **VNTE-Hill937（高地 937）** 完成了整局测试和复盘。1.3.1-beta6 中，每张图都由 48 个 Bot 分成两队，自然打到结算。1.3.2-beta1 对这三张图做了 48 个 Bot 的分阶段复测，重点观察顺化 D、E 点。本版没有重跑三张图的完整自然局，也没有复测 BO 地图。后续将逐步适配更多地图。
+全部 25 张图都用 48 个 Bot 检查了各个争夺阶段，另选部分地图让双方自然打完整局。地形和支援距离会影响攻防节奏，有些点可能很快失守，有些点仍然久攻不下。选图时和随包说明里都能查看逐图体验。BO 1.3 仍可选装，本轮实测范围为越南本体领土模式。测试中偶尔遇到开局无响应，若你也遇到，请反馈地图和大致时间。
 
 [在 GitHub 下载](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/releases/latest) · [反馈问题或提出建议](https://github.com/ishtli/RS2Vietnam-AI-Overhaul/issues/new) · [在 ModDB 获取 Black Orchestra 1.3 完整包](https://www.moddb.com/mods/black-orchestra37-54/downloads/bo-beta-release-13-full)
 
@@ -47,7 +47,7 @@ Only the player ZIP and its SHA-256 checksum are available here. Older in-app an
 
 **修复**　使用自定义目录或需要重试时，在「安装 / 修复」确认路径，点「检查环境」再点「升级并校验」。增强版应显示「AI 与启动器一致」。BO 有缺件或损坏时才需再次提供 BO 1.3 来源。修复 BO 资源时可沿用「仅安装 BO」。安装页有「安装与升级说明」按钮，随包附中文 `安装前推荐阅读.txt` 和英文 `readme.txt`。
 
-本页只提供玩家包和同名 SHA-256 校验文件。旧版启动器或随包说明中的下载提示如有出入，请以此页为准。GitHub 自动生成的 Source code 压缩包只含本页说明。
+请下载玩家版 ZIP，同名 SHA-256 文件可用于校验。GitHub 自动生成的 Source code 压缩包只含本页说明。
 
 ### 帮助和反馈
 
