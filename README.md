@@ -4,6 +4,8 @@ Play solo against bots on your PC. Choose a map, set the bot count and difficult
 
 This unofficial Windows mod for Rising Storm 2: Vietnam supports offline solo play. **1.3.2** brings map-specific AI to **all 25 Territories (TE) maps in the base game**. Try **VNTE-HueCity** for street fighting, **VNTE-CuChi** for close combat or **VNTE-Hill937** for hillside assaults.
 
+**In-match controls** · Start a solo match with enhanced bots, then open **In match** in the launcher. Change aim, mixed aim or the bot count without starting over. Territories also supports caution and aggression. Select **Apply to match** and resume play. Your saved preset stays unchanged.
+
 **Playtest coverage**
 
 We checked every objective stage on all 25 maps with 48 bots. We also watched a smaller selection of full matches play out naturally. Map layouts and travel times vary, so some objectives still fall quickly while others can hold up an attack. See the map picker and the included guide for details. Black Orchestra 1.3 remains optional. This round of testing covered Vietnam TE. We saw an occasional freeze early in a test round. If you encounter it, please include the map and approximate time in your report.
@@ -32,6 +34,8 @@ Download the player ZIP. You can verify it with the matching SHA-256 file. GitHu
 在本机与 Bot 进行单人对局。选择地图、人数和难度后，在「开局」页点击「开始单机对局」。
 
 这是《风起云涌 2：越南》的非官方 Windows 单机模组。**1.3.2** 已针对**越南本体全部 25 张领土模式（TE）地图**优化 AI。想打巷战可以先试 **VNTE-HueCity（顺化）**，喜欢近距离交火可以试 **VNTE-CuChi（古芝）**，山地攻防推荐 **VNTE-Hill937（高地 937）**。
+
+**局内调整**　进入增强 Bot 单人对局后，切回启动器就能调枪法、混合枪法和 Bot 人数。领土模式还可调行动谨慎度和主动清敌。点击「应用到本局」，回到游戏并解除暂停即可。下次开局仍沿用原来的预设。
 
 **测试范围**
 
